@@ -1,0 +1,116 @@
+<?php
+$nama = "Her Name";
+?>
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Small Explanation</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>
+    A Small Explanation,<br>
+    For The One I Choose
+</h1>
+
+<div class="line"></div>
+
+<p class="letter">
+Dear <?= $nama ?>, Ibun ibun
+
+First of all, I have to admit something. Your little angry face today was actually very cute, but behind that cute jealousy, I know there was a feeling that I should never ignore.
+
+I know last night's dream was not my fault (please don't blame my sleeping version, ahihi). Still, I understand why it stayed in your mind and made you feel uncomfortable.
+
+As for today, the moment at church was simply a part of the service and nothing more. The moment at the gas station was just me helping someone who needed a hand. There was no hidden meaning behind any of those moments, no secret story, no hidden chapter, and no one else waiting for my attention.
+
+Because after all of those random moments happened, the person I still wanted to talk to, laugh with, and share my day with was you.
+
+I did not make this little website because I made a huge mistake. I made it because your feelings matter to me, even when the reason behind them may seem small. I never want you to feel like I am making fun of your jealousy or dismissing what you feel.
+
+I would rather reassure you, understand you, and remind you that you are still the person I choose. So if today made you overthink, I am sorry for letting those thoughts stay with you longer than they should have.
+
+Maybe one day we will look back and laugh about the dream, the church moment, and the stubborn motorcycle seat.
+
+Until then, I just want you to remember one thing,
+
+Random moments may happen around me, but choosing you is never random.
+
+With all my sincerity,
+
+The one who still chooses you, every single day
+AL
+
+</p>
+
+<div class="buttons">
+
+<button onclick="talk()">
+I Need To Talk To You
+</button>
+
+<button onclick="remember()">
+Still Thinking About It?
+</button>
+
+</div>
+
+<div id="popup"></div>
+
+</div>
+
+<script>
+
+function talk(){
+
+document.getElementById("popup").innerHTML = `
+<div class="message">
+
+Thank you for taking the time to read this.
+
+I do not expect this little page to immediately change how you feel.
+
+I just want you to know that your feelings will always matter to me.
+
+Whenever you are ready, I am here to listen to everything you want to say.
+
+</div>
+`;
+
+}
+
+
+function remember(){
+
+document.getElementById("popup").innerHTML = `
+<div class="message">
+
+Maybe your mind is still replaying the dream, the church moment, and the gas station incident.
+
+But let me remind you of something important.
+
+Those were just moments that happened.
+
+The person I choose, care for, and want to share my days with is still you.
+
+And that has never changed.
+
+</div>
+`;
+
+}
+
+</script>
+
+</body>
+</html>

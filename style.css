@@ -1,0 +1,203 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    min-height:100vh;
+    background:
+    linear-gradient(
+        135deg,
+        #081120,
+        #132238,
+        #1f3655
+    );
+
+    font-family: Georgia, serif;
+
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:30px;
+}
+
+
+/* Glass card */
+
+.card{
+
+    width:700px;
+    max-width:100%;
+
+    background:rgba(255,255,255,0.10);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    border-radius:28px;
+
+    padding:50px;
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,0.45);
+
+    animation:fade 1.3s ease;
+}
+
+
+@keyframes fade{
+
+from{
+    opacity:0;
+    transform:translateY(30px);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0);
+}
+
+}
+
+
+h1{
+
+    text-align:center;
+
+    font-size:36px;
+
+    font-weight:normal;
+
+    line-height:1.4;
+}
+
+
+.line{
+
+    width:90px;
+
+    height:1px;
+
+    background:white;
+
+    margin:22px auto 35px auto;
+
+    opacity:.6;
+}
+
+
+/* The letter */
+
+.letter{
+
+    white-space:pre-line;
+
+    text-align:justify;
+
+    line-height:1.9;
+
+    font-size:17px;
+
+    color:rgba(255,255,255,.92);
+}
+
+
+/* Buttons */
+
+.buttons{
+
+    margin-top:35px;
+
+    display:flex;
+
+    gap:15px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+}
+
+
+button{
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:white;
+
+    color:#081120;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 10px 25px rgba(255,255,255,.35);
+}
+
+
+/* Popup message */
+
+.message{
+
+    margin-top:25px;
+
+    padding:22px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.12);
+
+    text-align:justify;
+
+    line-height:1.8;
+
+    animation:fade .6s ease;
+}
+
+
+/* Mobile */
+
+@media(max-width:600px){
+
+    .card{
+
+        padding:30px;
+    }
+
+
+    h1{
+
+        font-size:26px;
+    }
+
+
+    .letter{
+
+        font-size:15px;
+    }
+
+
+    button{
+
+        width:100%;
+    }
+
+}
